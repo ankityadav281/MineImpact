@@ -1,0 +1,115 @@
+.comparison-controls-panel {
+  padding: 2.5rem;
+  background-color: var(--charcoal-900);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.comparison-controls-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.comparison-controls-title {
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: 800;
+  margin: 0;
+  font-family: var(--font-heading);
+}
+
+.comparison-controls-intro {
+  font-size: 0.8rem;
+  color: var(--charcoal-400);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.comparison-control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.comparison-control-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--charcoal-200);
+  text-transform: uppercase;
+}
+
+.comparison-power-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  background-color: var(--charcoal-800);
+  padding: 0.25rem;
+  border-radius: 8px;
+}
+
+.comparison-power-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  background-color: transparent;
+  transition: all var(--transition-fast);
+}
+
+.comparison-power-btn.active-grid {
+  background-color: var(--charcoal-700);
+  color: white;
+}
+
+.comparison-power-btn.active-green {
+  background-color: var(--emerald-600);
+  color: white;
+}
+
+.comparison-power-btn.inactive {
+  color: var(--charcoal-400);
+}
+
+.comparison-slider-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.comparison-slider-val {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+}
+
+.comparison-slider {
+  width: 100%;
+  accent-color: var(--emerald-500);
+  cursor: pointer;
+  background-color: var(--charcoal-800);
+  height: 6px;
+  border-radius: 3px;
+}
+
+.comparison-control-help {
+  font-size: 0.6rem;
+  color: var(--charcoal-400);
+}
+
+.comparison-toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.comparison-toggle-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}

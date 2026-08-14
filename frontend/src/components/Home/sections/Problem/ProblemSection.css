@@ -1,0 +1,72 @@
+.problem-section {
+  background-color: var(--charcoal-50);
+}
+
+.problem-tag {
+  background-color: var(--amber-50);
+  color: var(--amber-500);
+  border-color: var(--amber-50);
+}
+
+.problem-card {
+  background-color: #ffffff;
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.problem-card-ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background-color: var(--amber-500);
+}
+
+.problem-card-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--amber-50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.problem-card-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--charcoal-400);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.problem-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--charcoal-900);
+  margin-bottom: 0.75rem;
+}
+
+.problem-card-desc {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--charcoal-700);
+  margin-bottom: 0.75rem;
+}
+
+.problem-card-detail {
+  font-size: 0.85rem;
+  color: var(--charcoal-500);
+  margin-top: auto;
+  line-height: 1.5;
+}

@@ -1,0 +1,209 @@
+.herovisual-container {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 480px;
+  margin: 0 auto;
+}
+
+.herovisual-indicator {
+  position: absolute;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.herovisual-indicator-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--emerald-400);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--emerald-400);
+}
+
+.herovisual-svg-area {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.herovisual-bg-ring-1 {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  border: 1px dashed rgba(52, 211, 153, 0.25);
+  pointer-events: none;
+}
+
+.herovisual-bg-ring-2 {
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  pointer-events: none;
+}
+
+.herovisual-center-node {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  z-index: 5;
+  background: radial-gradient(circle, rgba(15, 23, 42, 0.95) 0%, rgba(11, 15, 25, 0.98) 100%);
+  border: 2px solid var(--emerald-500);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+}
+
+.herovisual-center-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: white;
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.herovisual-center-title span {
+  color: var(--emerald-400);
+}
+
+.herovisual-center-subtitle {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--charcoal-300);
+  text-transform: uppercase;
+  letterSpacing: 0.05em;
+  max-width: 120px;
+  line-height: 1.2;
+}
+
+.herovisual-stage-node {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -24px;
+  margin-left: -24px;
+  z-index: 10;
+  transition: transform var(--transition-slow);
+}
+
+.herovisual-stage-bubble {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  background: var(--charcoal-950);
+}
+
+.herovisual-stage-bubble svg {
+  width: 20px;
+  height: 20px;
+  color: inherit;
+}
+
+.herovisual-stage-bubble.active {
+  transform: scale(1.2);
+  background: var(--charcoal-900);
+}
+
+.herovisual-stage-bubble.inactive {
+  opacity: 0.85;
+}
+
+.herovisual-stage-label {
+  position: absolute;
+  background-color: rgba(15, 23, 42, 0.95);
+  color: #ffffff;
+  padding: 0.3rem 0.65rem;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: none;
+}
+
+.herovisual-stage-label.active {
+  border-color: var(--emerald-400);
+  color: #ffffff;
+  transform: translateX(-50%) scale(1.1);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+
+.herovisual-stage-label.inactive {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.herovisual-tooltip {
+  position: absolute;
+  top: -150px;
+  width: 180px;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  z-index: 20;
+  box-shadow: var(--shadow-xl);
+  text-align: left;
+  animation: float 4s ease-in-out infinite;
+}
+
+.herovisual-tooltip-title {
+  aria-level: 4;
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: var(--charcoal-900);
+  margin-bottom: 0.35rem;
+  border-bottom: 1px solid var(--charcoal-200);
+  padding-bottom: 0.15rem;
+}
+
+.herovisual-tooltip-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.herovisual-tooltip-label {
+  color: var(--charcoal-500);
+}
+
+.herovisual-tooltip-val {
+  color: var(--charcoal-900);
+  text-align: right;
+}
+
+.herovisual-tooltip-val.highlight {
+  color: var(--emerald-700);
+  font-weight: 700;
+}

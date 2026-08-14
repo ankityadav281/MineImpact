@@ -1,0 +1,41 @@
+.benefits-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.benefits-card {
+  background-color: var(--charcoal-50);
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.75rem;
+  text-align: left;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.benefits-card-icon-wrapper {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background-color: var(--emerald-50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border: 1px solid var(--emerald-100);
+}
+
+.benefits-card-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--charcoal-900);
+  margin-bottom: 0.35rem;
+}
+
+.benefits-card-desc {
+  font-size: 0.85rem;
+  color: var(--charcoal-500);
+  line-height: 1.5;
+  margin: 0;
+}

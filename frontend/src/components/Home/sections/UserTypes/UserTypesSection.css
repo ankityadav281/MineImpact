@@ -1,0 +1,49 @@
+.usertypes-section {
+  background-color: var(--charcoal-50);
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.usertypes-card {
+  background-color: #ffffff;
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.usertypes-card-icon-wrapper {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background-color: var(--emerald-50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--emerald-100);
+}
+
+.usertypes-card-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--charcoal-900);
+}
+
+.usertypes-card-desc {
+  font-size: 0.9rem;
+  color: var(--charcoal-700);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.usertypes-card-details {
+  font-size: 0.8rem;
+  color: var(--charcoal-500);
+  border-top: 1px solid var(--charcoal-200);
+  padding-top: 0.75rem;
+  margin-top: auto;
+  line-height: 1.4;
+}

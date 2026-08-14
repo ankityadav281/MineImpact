@@ -1,0 +1,103 @@
+.principles-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.principles-tag {
+  background-color: rgba(16, 185, 129, 0.08);
+  color: var(--emerald-600);
+  border-color: rgba(16, 185, 129, 0.25);
+}
+
+.principles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.principle-card {
+  flex: 1 1 300px;
+  max-width: 380px;
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.principle-card-decor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--emerald-400), var(--emerald-500));
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.principle-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--emerald-300);
+  box-shadow: var(--shadow-xl);
+}
+
+.principle-card:hover .principle-card-decor {
+  opacity: 1;
+}
+
+.principle-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.principle-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.principle-card:hover .principle-card-icon {
+  background-color: var(--emerald-600);
+  color: #ffffff;
+  border-color: var(--emerald-600);
+}
+
+.principle-card-idx {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+}
+
+.principle-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.principle-card-desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  margin: 0;
+}

@@ -1,0 +1,93 @@
+.mission-section {
+  background: radial-gradient(circle at 50% 50%, #0d221e 0%, var(--charcoal-950) 100%);
+  color: #ffffff;
+  padding: 7rem 0;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mission-glow-1 {
+  position: absolute;
+  top: -10%;
+  left: 20%;
+  width: 350px;
+  height: 350px;
+  background: rgba(16, 185, 129, 0.06);
+  filter: blur(90px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mission-glow-2 {
+  position: absolute;
+  bottom: -10%;
+  right: 20%;
+  width: 350px;
+  height: 350px;
+  background: rgba(52, 211, 153, 0.04);
+  filter: blur(90px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mission-container {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  z-index: 5;
+}
+
+.mission-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-full);
+  color: var(--emerald-400);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.mission-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--emerald-400);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0;
+}
+
+.mission-statement {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-image: linear-gradient(135deg, #ffffff 30%, var(--emerald-300) 100%);
+  margin: 1rem 0;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 768px) {
+  .mission-statement {
+    font-size: 1.75rem;
+  }
+}
+
+.mission-desc {
+  font-size: 1.15rem;
+  color: #e2e8f0;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0;
+}

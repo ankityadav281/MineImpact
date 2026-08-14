@@ -1,0 +1,292 @@
+.lifecycle-main {
+  background-color: var(--charcoal-900);
+  color: #ffffff;
+}
+
+.lifecycle-tag {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--emerald-400);
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+.lifecycle-title {
+  color: #ffffff;
+}
+
+.lifecycle-desc {
+  color: var(--charcoal-400);
+}
+
+.lifecycle-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+.lifecycle-horizontal-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 0;
+}
+
+.lifecycle-horizontal-line-bg {
+  position: absolute;
+  top: 25px;
+  left: 20px;
+  right: 20px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+}
+
+.lifecycle-horizontal-line-progress {
+  height: 100%;
+  background-color: var(--emerald-500);
+  box-shadow: 0 0 10px var(--emerald-500);
+  transition: width var(--transition-normal);
+}
+
+.lifecycle-stage-btn {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+  width: 70px;
+  outline: none;
+}
+
+.lifecycle-stage-bubble {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all var(--transition-normal);
+}
+
+.lifecycle-stage-bubble.active {
+  background-color: var(--emerald-500);
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  box-shadow: 0 0 15px var(--emerald-500);
+}
+
+.lifecycle-stage-bubble.inactive {
+  background-color: var(--charcoal-800);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  color: var(--charcoal-400);
+}
+
+.lifecycle-stage-step-num {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 800;
+  marginTop: 0.5rem;
+}
+
+.lifecycle-stage-step-num.active {
+  color: var(--emerald-400);
+}
+
+.lifecycle-stage-step-num.inactive {
+  color: var(--charcoal-400);
+}
+
+.lifecycle-stage-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-top: 0.2rem;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.lifecycle-stage-name.active {
+  color: #ffffff;
+}
+
+.lifecycle-stage-name.inactive {
+  color: var(--charcoal-400);
+}
+
+.lifecycle-vertical-container {
+  display: none;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.lifecycle-vertical-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.lifecycle-vertical-item.active {
+  background-color: rgba(16, 185, 129, 0.15);
+  border: 1px solid var(--emerald-500);
+}
+
+.lifecycle-vertical-item.inactive {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.lifecycle-vertical-bubble {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.lifecycle-vertical-bubble.active {
+  background-color: var(--emerald-500);
+}
+
+.lifecycle-vertical-bubble.inactive {
+  background-color: var(--charcoal-800);
+}
+
+.lifecycle-vertical-step-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+  text-transform: uppercase;
+}
+
+.lifecycle-vertical-title {
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.lifecycle-vertical-desc {
+  font-size: 0.8rem;
+  color: var(--charcoal-400);
+  margin-top: 0.25rem;
+}
+
+.lifecycle-details-panel {
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+  box-shadow: var(--shadow-xl);
+}
+
+.lifecycle-details-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.lifecycle-details-step-badge {
+  background-color: var(--emerald-500);
+  color: white;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+.lifecycle-details-title {
+  font-size: 1.75rem;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.lifecycle-details-text {
+  font-size: 1.05rem;
+  color: var(--charcoal-200);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.lifecycle-details-tip {
+  font-size: 0.85rem;
+  color: var(--charcoal-400);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.lifecycle-details-metrics-panel {
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lifecycle-metrics-header {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--emerald-400);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.5rem;
+  margin: 0;
+}
+
+.lifecycle-metric-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.lifecycle-metric-label {
+  font-size: 0.7rem;
+  color: var(--charcoal-400);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.lifecycle-metric-value {
+  font-size: 0.9rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+@media (min-width: 769px) {
+  .lifecycle-horizontal-container {
+    display: flex !important;
+  }
+  .lifecycle-vertical-container {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .lifecycle-horizontal-container {
+    display: none !important;
+  }
+  .lifecycle-vertical-container {
+    display: flex !important;
+  }
+  .lifecycle-details-panel {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    padding: 1.5rem !important;
+  }
+}

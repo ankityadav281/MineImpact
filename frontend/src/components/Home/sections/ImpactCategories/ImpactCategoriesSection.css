@@ -1,0 +1,94 @@
+.impact-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.impact-card {
+  background-color: var(--charcoal-50);
+  border: 1.5px solid var(--charcoal-200);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  cursor: pointer;
+  position: relative;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.impact-card.hovered {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-xl);
+}
+
+.impact-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.impact-card-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--charcoal-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.impact-card-emoji {
+  font-size: 1.5rem;
+}
+
+.impact-card-name {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--charcoal-900);
+}
+
+.impact-card-desc {
+  font-size: 0.825rem;
+  color: var(--charcoal-500);
+  line-height: 1.5;
+}
+
+.impact-card-footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.impact-card-bar-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--charcoal-700);
+  margin-bottom: 0.35rem;
+}
+
+.impact-card-bar-bg {
+  height: 6px;
+  background-color: var(--charcoal-200);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.impact-card-bar-progress {
+  height: 100%;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 3px;
+}
+
+.impact-card-subtext {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.65rem;
+  color: var(--charcoal-400);
+  font-weight: 600;
+}

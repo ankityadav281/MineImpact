@@ -1,0 +1,128 @@
+.challenge-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.challenge-tag {
+  background-color: rgba(245, 158, 11, 0.08);
+  color: var(--amber-500);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+.challenge-grid {
+  margin-bottom: 4rem;
+}
+
+.challenge-card {
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  transition: all var(--transition-normal);
+}
+
+.challenge-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--emerald-300);
+  box-shadow: var(--shadow-xl);
+}
+
+.challenge-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.challenge-card-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.challenge-card:hover .challenge-card-icon {
+  background-color: var(--emerald-600);
+  color: #ffffff;
+  border-color: var(--emerald-600);
+}
+
+.challenge-card-num {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+}
+
+.challenge-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.challenge-card-desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Callout Box styling */
+.challenge-footer-callout {
+  margin: 4rem auto 0 auto;
+  max-width: 680px;
+  background-color: var(--emerald-50);
+  border: 1px solid var(--emerald-100);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.challenge-footer-dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--emerald-500);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.challenge-footer-text {
+  font-size: 1.05rem;
+  color: var(--emerald-900);
+  margin: 0;
+  text-align: left;
+}
+
+.challenge-footer-text strong {
+  font-weight: 700;
+  color: var(--emerald-800);
+}
+
+@media (max-width: 768px) {
+  .challenge-footer-callout {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.25rem;
+    gap: 0.5rem;
+  }
+  
+  .challenge-footer-text {
+    text-align: center;
+  }
+}

@@ -1,0 +1,236 @@
+.wizard-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.wizard-modal-panel {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--charcoal-200);
+  box-shadow: var(--shadow-xl);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.wizard-header {
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--charcoal-200);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--charcoal-50);
+}
+
+.wizard-header-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.wizard-header-icon {
+  color: var(--emerald-600);
+}
+
+.wizard-header-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--charcoal-900);
+}
+
+.wizard-close-btn {
+  background: none;
+  border: none;
+  color: var(--charcoal-400);
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  transition: color var(--transition-fast);
+}
+
+.wizard-close-btn:hover {
+  color: var(--charcoal-700);
+}
+
+.wizard-body {
+  padding: 2rem;
+}
+
+.wizard-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.wizard-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.wizard-loading-panel {
+  padding: 1rem;
+  background-color: var(--charcoal-50);
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.wizard-loading-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--charcoal-700);
+}
+
+.wizard-loading-track {
+  width: 100%;
+  height: 6px;
+  background-color: var(--charcoal-200);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.wizard-loading-progress {
+  height: 100%;
+  background-color: var(--emerald-500);
+  animation: loading-bar-anim 2.5s ease-in-out;
+}
+
+.wizard-btn-submit {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.wizard-success-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.wizard-success-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--emerald-50);
+  color: var(--emerald-500);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid var(--emerald-100);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+}
+
+.wizard-success-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--charcoal-900);
+}
+
+.wizard-success-desc {
+  font-size: 0.9rem;
+  color: var(--charcoal-500);
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.wizard-summary-card {
+  width: 100%;
+  background-color: var(--charcoal-50);
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  text-align: left;
+}
+
+.wizard-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.wizard-summary-row.highlight {
+  margin-top: 0.3rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--charcoal-300);
+  font-weight: 700;
+}
+
+.wizard-summary-label {
+  color: var(--charcoal-600);
+}
+
+.wizard-summary-val {
+  color: var(--charcoal-900);
+  font-weight: 600;
+}
+
+.wizard-summary-grade {
+  display: inline-block;
+  background-color: var(--emerald-100);
+  color: var(--emerald-800);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.wizard-actions-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.wizard-btn-main {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 0.95rem;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.wizard-btn-sub {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@keyframes loading-bar-anim {
+  0% { width: 0%; }
+  30% { width: 45%; }
+  70% { width: 85%; }
+  100% { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .wizard-form-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+  }
+}

@@ -1,0 +1,225 @@
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  transition: all var(--transition-normal);
+  border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.navbar-header.scrolled {
+  background-color: rgba(15, 23, 42, 0.95);
+}
+
+.navbar-header.not-scrolled {
+  background-color: rgba(15, 23, 42, 0.85);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  cursor: default;
+  user-select: none;
+}
+
+.navbar-logo-svg-wrapper {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-logo-circle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.navbar-logo-mountain {
+  width: 22px;
+  height: 22px;
+  color: var(--emerald-400);
+  z-index: 1;
+}
+
+.navbar-logo-text-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.navbar-brand-name span {
+  color: var(--emerald-400);
+}
+
+.navbar-brand-sub {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--charcoal-400);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar-nav-list {
+  display: flex;
+  gap: 1.75rem;
+  list-style: none;
+}
+
+.navbar-nav-link {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.navbar-nav-link:hover {
+  color: var(--emerald-400);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-btn-login {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  transition: color var(--transition-fast);
+}
+
+.navbar-btn-login:hover {
+  color: var(--emerald-400);
+}
+
+.navbar-mobile-toggle {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  display: none;
+}
+
+.navbar-mobile-drawer {
+  position: fixed;
+  inset: 0;
+  top: 80px;
+  background-color: rgba(15, 23, 42, 0.98);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.navbar-mobile-drawer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.navbar-mobile-drawer-link {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar-mobile-drawer-actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.navbar-mobile-drawer-btn-login {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar-mobile-drawer-btn-start {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+
+@media (min-width: 769px) {
+  .desktop-only {
+    display: flex !important;
+  }
+  .navbar-mobile-toggle {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none !important;
+  }
+  .navbar-mobile-toggle {
+    display: block !important;
+  }
+}
+
+.navbar-nav-link.active {
+  color: var(--emerald-400) !important;
+  font-weight: 700;
+}
+
+.navbar-mobile-drawer-link.active {
+  color: var(--emerald-400) !important;
+  border-bottom-color: var(--emerald-400) !important;
+}

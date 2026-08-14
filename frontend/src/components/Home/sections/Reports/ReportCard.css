@@ -1,0 +1,83 @@
+.report-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  text-align: left;
+}
+
+.report-card.selected {
+  background-color: var(--emerald-50);
+  border: 1.5px solid var(--emerald-500);
+  box-shadow: var(--shadow-sm);
+}
+
+.report-card.unselected {
+  background-color: var(--charcoal-50);
+  border: 1.5px solid var(--charcoal-200);
+}
+
+.report-card.enabled {
+  cursor: pointer;
+}
+
+.report-card.disabled {
+  cursor: not-allowed;
+}
+
+.report-card-icon-wrapper {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.report-card-icon-wrapper.selected {
+  background-color: var(--emerald-500);
+  color: white;
+}
+
+.report-card-icon-wrapper.unselected {
+  background-color: var(--charcoal-200);
+  color: var(--charcoal-600);
+}
+
+.report-card-content {
+  flex-grow: 1;
+}
+
+.report-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.report-card-title {
+  font-size: 1rem;
+  color: var(--charcoal-900);
+  font-weight: 800;
+  margin: 0;
+}
+
+.report-card-code {
+  font-size: 0.65rem;
+  background-color: white;
+  border: 1px solid var(--charcoal-200);
+  color: var(--charcoal-500);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.report-card-desc {
+  font-size: 0.8rem;
+  color: var(--charcoal-500);
+  margin-top: 0.25rem;
+  line-height: 1.4;
+}

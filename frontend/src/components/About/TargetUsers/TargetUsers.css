@@ -1,0 +1,68 @@
+.target-users-section {
+  background-color: var(--charcoal-50);
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.users-tag {
+  background-color: var(--emerald-50);
+  color: var(--emerald-700);
+  border-color: var(--emerald-100);
+}
+
+.users-grid {
+  gap: 2rem;
+}
+
+.user-card {
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  transition: all var(--transition-normal);
+}
+
+.user-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--emerald-300);
+  box-shadow: var(--shadow-xl);
+}
+
+.user-card-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  transition: all var(--transition-normal);
+}
+
+.user-card:hover .user-card-icon-wrapper {
+  background-color: var(--emerald-600);
+  color: #ffffff;
+  border-color: var(--emerald-600);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.user-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.user-card-desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  margin: 0;
+}

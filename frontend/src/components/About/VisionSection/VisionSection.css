@@ -1,0 +1,109 @@
+.vision-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.vision-container {
+  display: grid;
+  grid-template-columns: 0.5fr 1.5fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .vision-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  
+  .vision-icon-column {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.vision-tag {
+  background-color: var(--emerald-50);
+  color: var(--emerald-700);
+  border-color: var(--emerald-100);
+}
+
+/* Pulsing compass container */
+.vision-icon-outer {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: var(--emerald-50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--emerald-100);
+}
+
+.vision-icon-inner {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: var(--emerald-500);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.3);
+}
+
+.vision-compass-icon {
+  animation: rotate-compass 10s ease-in-out infinite;
+}
+
+@keyframes rotate-compass {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+}
+
+/* Narrative */
+.vision-content {
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .vision-content {
+    text-align: center;
+  }
+  .vision-content h2 {
+    text-align: center !important;
+  }
+}
+
+.vision-statement {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--charcoal-900);
+  margin: 1rem 0 1.25rem 0;
+  border-left: 3px solid var(--emerald-500);
+  padding-left: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .vision-statement {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+.vision-desc {
+  font-size: 1.05rem;
+  color: var(--charcoal-600);
+  line-height: 1.7;
+  margin: 0;
+}

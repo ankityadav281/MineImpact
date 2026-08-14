@@ -1,0 +1,123 @@
+.export-console {
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--charcoal-200);
+  background-color: var(--charcoal-50);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.export-console-title {
+  font-size: 1.2rem;
+  color: var(--charcoal-900);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-heading);
+}
+
+.export-console-desc {
+  font-size: 0.85rem;
+  color: var(--charcoal-500);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.export-console-preview-box {
+  background-color: #ffffff;
+  border: 1px solid var(--charcoal-200);
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.export-console-preview-label {
+  font-size: 0.65rem;
+  color: var(--emerald-600);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.export-console-preview-title {
+  font-size: 0.95rem;
+  color: var(--charcoal-900);
+  font-weight: 800;
+  margin: 0.15rem 0;
+}
+
+.export-console-preview-meta {
+  font-size: 0.75rem;
+  color: var(--charcoal-400);
+  font-weight: 600;
+}
+
+.export-console-loader-wrapper {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.export-console-loader-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--charcoal-700);
+  margin-bottom: 0.5rem;
+}
+
+.export-console-loader-status {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.export-console-progress-track {
+  height: 6px;
+  background-color: var(--charcoal-200);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.export-console-progress-bar {
+  height: 100%;
+  background-color: var(--emerald-600);
+  transition: width 0.2s ease;
+}
+
+.export-console-alert-success {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--emerald-50);
+  border: 1px solid var(--emerald-100);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 2rem;
+  color: var(--emerald-900);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.export-console-success-title {
+  margin: 0;
+  font-weight: 750;
+}
+
+.export-console-success-sub {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--emerald-700);
+}
+
+.export-console-btn-generate {
+  width: 100%;
+  padding: 0.9rem;
+  font-size: 1rem;
+}
+
+.export-console-btn-generate:disabled {
+  cursor: not-allowed;
+}

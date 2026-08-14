@@ -1,0 +1,173 @@
+.what-is-section {
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.what-is-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .what-is-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+.what-is-content {
+  text-align: left;
+}
+
+.section-title.text-left {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.what-is-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 1.05rem;
+  color: var(--charcoal-600);
+  line-height: 1.7;
+}
+
+.what-is-text-block p {
+  margin: 0;
+}
+
+/* Diagram styling */
+.what-is-diagram-wrapper {
+  background-color: var(--charcoal-50);
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.what-is-diagram-header {
+  text-align: left;
+  margin-bottom: 2rem;
+}
+
+.what-is-diagram-header h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--charcoal-900);
+  margin-bottom: 0.5rem;
+}
+
+.what-is-diagram-header p {
+  font-size: 0.875rem;
+  color: var(--charcoal-500);
+}
+
+.what-is-steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.what-is-step-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.what-is-step-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  width: 100%;
+  transition: all var(--transition-normal);
+}
+
+.what-is-step-card:hover {
+  transform: translateX(6px);
+  border-color: var(--emerald-400);
+  box-shadow: var(--shadow-md);
+}
+
+.what-is-step-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.what-is-step-text {
+  flex-grow: 1;
+  text-align: left;
+  position: relative;
+  padding-right: 2rem;
+}
+
+.what-is-step-num {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+  user-select: none;
+}
+
+.what-is-step-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.25rem;
+}
+
+.what-is-step-desc {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Connectors */
+.what-is-step-connector {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--emerald-500);
+}
+
+.connector-arrow {
+  transform: rotate(90deg);
+}
+
+@media (max-width: 768px) {
+  .what-is-diagram-wrapper {
+    padding: 1.5rem;
+  }
+  
+  .what-is-step-card {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .what-is-step-num {
+    display: none;
+  }
+}

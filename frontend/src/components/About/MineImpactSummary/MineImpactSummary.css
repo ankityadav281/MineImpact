@@ -1,0 +1,112 @@
+.summary-section {
+  background-color: var(--charcoal-50);
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.summary-tag {
+  background-color: var(--emerald-50);
+  color: var(--emerald-700);
+  border-color: var(--emerald-100);
+}
+
+.summary-flow-container {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.summary-flow-step-wrapper {
+  flex: 1;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+.summary-flow-card {
+  padding: 2.5rem 1.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.summary-flow-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.summary-flow-label {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.25rem;
+}
+
+.summary-flow-icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: transform var(--transition-normal);
+}
+
+.summary-flow-card:hover .summary-flow-icon-circle {
+  transform: scale(1.15);
+}
+
+.summary-flow-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+}
+
+.summary-flow-desc {
+  font-size: 0.875rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Divider arrows */
+.summary-flow-divider {
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--emerald-500);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+@media (max-width: 992px) {
+  .summary-flow-container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .summary-flow-step-wrapper {
+    width: 100%;
+  }
+
+  .summary-flow-divider {
+    left: 50%;
+    top: -24px;
+    transform: translateX(-50%) rotate(90deg);
+  }
+}

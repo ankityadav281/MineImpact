@@ -1,0 +1,103 @@
+.howitworks-section {
+  background-color: var(--charcoal-50);
+}
+
+.howitworks-card {
+  background-color: #ffffff;
+  border: 1px solid var(--charcoal-200);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.75rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+  box-shadow: var(--shadow-sm);
+}
+
+.howitworks-step-num {
+  position: absolute;
+  top: -15px;
+  right: 25px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  fontWeight: 800;
+  font-family: var(--font-heading);
+  box-shadow: var(--shadow-md);
+  fontSize: 1rem;
+}
+
+.howitworks-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--charcoal-100);
+  color: var(--charcoal-900);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--charcoal-200);
+  margin-bottom: 0.25rem;
+}
+
+.howitworks-card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--charcoal-900);
+}
+
+.howitworks-card-desc {
+  font-size: 0.875rem;
+  color: var(--charcoal-500);
+  line-height: 1.5;
+}
+
+.howitworks-flow-banner {
+  margin-top: 3.5rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--charcoal-200);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.howitworks-flow-banner-title {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--charcoal-500);
+  text-transform: uppercase;
+  margin-right: 0.75rem;
+}
+
+.howitworks-flow-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--charcoal-900);
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.howitworks-flow-badge-active {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--emerald-600);
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 700;
+}

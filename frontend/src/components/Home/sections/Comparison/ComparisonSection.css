@@ -1,0 +1,21 @@
+.comparison-main {
+  background-color: var(--charcoal-50);
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.comparison-panel {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--charcoal-200);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  background-color: #ffffff;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .comparison-panel {
+    grid-template-columns: 1fr !important;
+  }
+}

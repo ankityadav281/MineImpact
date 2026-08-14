@@ -1,0 +1,119 @@
+.data-decision-section {
+  background-color: var(--charcoal-50);
+  border-bottom: 1px solid var(--charcoal-200);
+}
+
+.data-tag {
+  background-color: var(--emerald-50);
+  color: var(--emerald-700);
+  border-color: var(--emerald-100);
+}
+
+.data-steps-wrapper {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.data-step-column {
+  flex: 1;
+  display: flex;
+  position: relative;
+}
+
+.data-step-card {
+  padding: 2.25rem 1.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--charcoal-200);
+  background: #ffffff;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  transition: all var(--transition-normal);
+}
+
+.data-step-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--emerald-300);
+  box-shadow: var(--shadow-xl);
+}
+
+.data-step-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--emerald-400);
+}
+
+.data-step-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  transition: all var(--transition-normal);
+}
+
+.data-step-card:hover .data-step-icon {
+  background-color: var(--emerald-600);
+  color: #ffffff;
+  border-color: var(--emerald-600);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.data-step-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.data-step-desc {
+  font-size: 0.875rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* Connectors */
+.data-connector-arrow {
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--emerald-500);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .data-steps-wrapper {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .data-step-column {
+    width: 100%;
+  }
+
+  .data-connector-arrow {
+    left: 50%;
+    top: -24px;
+    transform: translateX(-50%) rotate(90deg);
+  }
+}
