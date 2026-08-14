@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Mail, ArrowRight, ArrowLeft, Loader2, AlertCircle, CheckCircle2 } from 'lucide-react';
 import './LoginPage.css'; // Reuses login layout and styling classes
+import { API_BASE_URL } from '../../config/api';
 
 export default function ForgotPasswordPage({ onNavigate }) {
   const [email, setEmail] = useState('');
@@ -34,7 +35,7 @@ export default function ForgotPasswordPage({ onNavigate }) {
 
     setIsLoading(true);
 
-    fetch('http://localhost:5000/api/auth/forgot-password', {
+    fetch(`${API_BASE_URL}/api/auth/forgot-password`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'

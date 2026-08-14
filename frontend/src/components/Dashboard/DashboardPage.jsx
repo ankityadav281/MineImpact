@@ -32,10 +32,12 @@ import {
   BookOpen,
   Eye,
   EyeOff,
-  Sparkles
+  Sparkles,
+  History
 } from 'lucide-react';
 import './DashboardPage.css';
 import { calculateDashboardMetrics } from '../../utils/sustainabilityCalculator';
+import { API_BASE_URL } from '../../config/api';
 import { generateAssessmentPDF } from '../../utils/pdfGenerator';
 
 export default function DashboardPage({ onNavigate, onStartAssessment, user, onLogout, refreshTrigger }) {
@@ -151,7 +153,7 @@ export default function DashboardPage({ onNavigate, onStartAssessment, user, onL
     setIsLoading(true);
     setError(null);
     try {
-      const res = await fetch('http://localhost:5000/api/assessments', {
+      const res = await fetch(`${API_BASE_URL}/api/assessments`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -182,7 +184,7 @@ export default function DashboardPage({ onNavigate, onStartAssessment, user, onL
     if (!window.confirm('Are you sure you want to delete this lifecycle assessment?')) return;
     const token = localStorage.getItem('mineimpact_token');
     try {
-      const res = await fetch(`http://localhost:5000/api/assessments/${id}`, {
+      const res = await fetch(`${API_BASE_URL}/api/assessments/${id}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`

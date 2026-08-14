@@ -21,6 +21,7 @@ import LoginPage from './components/Auth/LoginPage';
 import SignupPage from './components/Auth/SignupPage';
 import ForgotPasswordPage from './components/Auth/ForgotPasswordPage';
 import DashboardPage from './components/Dashboard/DashboardPage';
+import { API_BASE_URL } from './config/api';
 
 function App() {
   const [isWizardOpen, setIsWizardOpen] = useState(false);
@@ -63,7 +64,7 @@ function App() {
   // Verify and fetch user details if token exists
   useEffect(() => {
     if (token) {
-      fetch('http://localhost:5000/api/auth/me', {
+      fetch(`${API_BASE_URL}/api/auth/me`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }

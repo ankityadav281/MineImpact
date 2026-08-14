@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Building2, User, Mail, Lock, Eye, EyeOff, Check, X, ArrowRight, ArrowLeft, Loader2, AlertCircle, CheckCircle } from 'lucide-react';
 import './LoginPage.css'; // Reuses login page layout and styles
+import { API_BASE_URL } from '../../config/api';
 
 export default function SignupPage({ onNavigate, onSignupSuccess }) {
   const [fullName, setFullName] = useState('');
@@ -146,7 +147,7 @@ export default function SignupPage({ onNavigate, onSignupSuccess }) {
 
     setIsLoading(true);
 
-    fetch('http://localhost:5000/api/auth/signup', {
+    fetch(`${API_BASE_URL}/api/auth/signup`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'

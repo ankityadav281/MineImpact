@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { X, CheckCircle, ArrowRight, Layers } from 'lucide-react';
 import './AssessmentWizard.css';
+import { API_BASE_URL } from '../../../../config/api';
 
 export default function AssessmentWizard({ isOpen, onClose, token, onAssessmentCreated, onNavigate }) {
   const [wizardStep, setWizardStep] = useState(1);
@@ -25,7 +26,7 @@ export default function AssessmentWizard({ isOpen, onClose, token, onAssessmentC
     e.preventDefault();
     setInitializing(true);
 
-    fetch('http://localhost:5000/api/assessments', {
+    fetch(`${API_BASE_URL}/api/assessments`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
