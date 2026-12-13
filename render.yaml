@@ -18,7 +18,7 @@ services:
         sync: false
 
   - type: web
-    name: mineimpact-frontend
+    name: mineimpact
     runtime: static
     rootDir: frontend
     buildCommand: npm install && npm run build
